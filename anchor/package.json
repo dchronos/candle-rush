@@ -1,0 +1,11 @@
+{
+  "name": "candle-rush-anchor",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "cargo +stable test --manifest-path tests-magicsvm-rs/Cargo.toml",
+    "build": "anchor build --ignore-keys"
+  },
+  "license": "MIT",
+  "packageManager": "yarn@1.22.19+sha1.4ba7fc5c6e704fce2066ecbfb0b0d8976fe62447"
+}

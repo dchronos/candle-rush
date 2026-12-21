@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# builds
+anchor/target/
+anchor/app/dist/
+anchor/tests-magicsvm-rs/target/
+test-utils/rust/target/
+
+# local keys / deploy artifacts / smoke state — NEVER commit
+devnet-deployer.json
+candle_rush-keypair.json
+deploy-buffer.json
+devnet-smoke-state.json
+*.keypair.json
+*keypair*.json
+*secret*.json
+*wallet*.json
+.env
+.env.local
+
+# logs / editor / OS
+*.log
+.DS_Store
+.idea/
+.vscode/

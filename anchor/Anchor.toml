@@ -1,0 +1,37 @@
+[toolchain]
+anchor_version = "1.0.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+candle-rush = "G18D9neYu5nP8qf7LrbTuo6nkiNfjtpa931SWYheW1G3"
+
+[programs.localnet]
+candle-rush = "G18D9neYu5nP8qf7LrbTuo6nkiNfjtpa931SWYheW1G3"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[[test.genesis]]
+address = "SPLxh1LVZzEkX99H6rqYizhytLWPZVV296zyYDPagv2"
+program = "tests/fixtures/ephemeral_token_program.so"
+upgradeable = false
+
+[[test.genesis]]
+address = "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh"
+program = "tests/fixtures/dlp.so"
+upgradeable = false
+
+[[test.genesis]]
+address = "PriCems5tHihc6UDXDjzjeawomAwBduWMGAi8ZUjppd"
+program = "tests/fixtures/ephemeral_oracle.so"
+upgradeable = false
+
+[scripts]
+test = "yarn test"
